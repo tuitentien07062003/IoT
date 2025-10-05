@@ -1,0 +1,41 @@
+.app-container {
+  margin-top: 50px;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+}
+
+.btn-off {
+  background-color: #555 !important;
+  color: white !important;
+}
+
+.btn-voice {
+  background-color: #1976d2 !important;
+  color: white !important;
+  font-weight: bold;
+  padding: 10px 20px !important;
+  border-radius: 8px !important;
+  margin-top: 20px;
+}
+
+.btn-voice.listening {
+  background-color: crimson !important;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 5px crimson; }
+  50% { box-shadow: 0 0 20px crimson; }
+  100% { box-shadow: 0 0 5px crimson; }
+}
+
+.slider-container {
+  width: 250px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.slider-label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
